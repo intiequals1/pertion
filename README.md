@@ -180,7 +180,7 @@ Die Website setzt keine Cookies und kein Tracking ein. Schriften (Merriweather, 
 
 Offenlegung gemäß § 25 Mediengesetz (Österreich):  
 **Claudiu Dangulea** · Karl-Popper-Straße 5/217 · 1100 Wien · Österreich  
-E-Mail: coolwebtoday@gmail.com
+E-Mail: claudiu@dangulea.at
 
 *Dieses Werk dient ausschließlich Informations-, Bildungs- und Diskussionszwecken. Erstausgabe 2026 · Selbstverlag via Amazon KDP.*
 
