@@ -1,5 +1,16 @@
 # Änderungsprotokoll
 
+## 2026-12-28 – Unternehmensgegenstand im Impressum
+
+### Was geändert wurde
+
+- `impressum.html`: Die Überschrift „Gewerbeberechtigungen (GISA)“ heißt jetzt „Unternehmensgegenstand und Gewerbeberechtigungen (GISA)“. Die Angaben darunter sind unverändert.
+
+### Warum
+
+- § 25 Mediengesetz verlangt vom Medieninhaber die Angabe des Unternehmensgegenstands. Die beiden Tätigkeiten standen bereits dort, waren aber nur als Gewerbeberechtigungen bezeichnet. Die Überschrift entspricht den anderen Websites des Betreibers.
+- Änderung mit KI-Unterstützung (Claude) erstellt.
+
 ## 2026-11-16 – Hinweis „im Aufbau“, Kammerzugehörigkeit im Impressum
 
 ### Was geändert wurde
