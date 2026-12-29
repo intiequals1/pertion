@@ -1,5 +1,17 @@
 # Änderungsprotokoll
 
+## 2026-12-29 – Empfänger in der Datenschutzerklärung
+
+### Was geändert wurde
+
+- `datenschutz.html`: mailbox.org als Anbieter des E-Mail-Postfachs und GitHub als Empfänger beim Laden des Porträts auf `autor.html` genannt. Die Aussage, dass keine Inhalte von anderen Servern geladen werden, ist entsprechend berichtigt. Stand 29. Dezember 2026.
+- `assets/js/main.js`: Der Hinweis beim ersten Besuch sagt nicht mehr, dass keine externen Dienste geladen werden.
+
+### Warum
+
+- Die Datenschutz-Grundverordnung verlangt, die Empfänger personenbezogener Daten zu nennen (Art. 13 Abs. 1 lit. e). Das Porträt bleibt auf raw.githubusercontent.com.
+- Änderung mit KI-Unterstützung (Claude) erstellt.
+
 ## 2026-12-28 – Unternehmensgegenstand im Impressum
 
 ### Was geändert wurde

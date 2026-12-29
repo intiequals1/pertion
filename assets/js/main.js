@@ -56,7 +56,7 @@ const NOTICE_KEY = 'pertion.datenschutzhinweis.v1';
   const box = document.createElement('aside');
   box.className = 'privacy-notice';
   box.setAttribute('aria-label', 'Datenschutzhinweis');
-  box.innerHTML = '<p>pertion.io setzt keine Cookies und kein Tracking ein und lädt keine externen Dienste. '
+  box.innerHTML = '<p>pertion.io setzt keine Cookies und kein Tracking ein. '
     + 'Wenn Sie diesen Hinweis schließen, wird nur das in Ihrem Browser vermerkt.</p>'
     + '<div class="privacy-notice-actions"><a href="datenschutz.html">Datenschutz</a>'
     + '<button type="button">Verstanden</button></div>';
